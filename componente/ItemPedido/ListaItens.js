@@ -1,0 +1,32 @@
+const ListaItens = ({
+    id,
+    produto_id,
+    pedido_id,
+    excluirClick,
+    alterarClick
+})=>{
+<tr>
+    <td>{id}</td>
+     <td>{produto_id}</td>
+    <td>{pedido_id}</td>
+     <td>
+        <button
+        className="btnExcluir"
+        onClick={excluirClick}
+        title="Excluir"
+        >
+       X
+        </button>
+     </td>
+        <td>
+        <button
+        className="btnAlterar"
+        onClick={alterarClick}
+        title="Alterar"
+        >
+         --
+        </button>
+     </td>
+</tr>
+};
+export default ListaItens;
